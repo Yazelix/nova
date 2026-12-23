@@ -30,7 +30,7 @@ If Yazelix is useful to you,
 
 ---
 
-**Eon, Nova's successor, is in early pre-beta.**
+**Eon, Nova's successor, is now in beta.**
 
 ![Eon with project tabs, the Agents sidebar, bar widgets and Helix](assets/screenshots/eon_workspace.png)
 
