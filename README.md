@@ -45,7 +45,7 @@ Eon is just Eon: one vertically integrated program that is its own terminal, wor
 - The sidebar shows which agents are working and which are done.
 - Helix (without Steel), Yazi, Nushell and LazyGit come pinned, and the movement keys are the same.
 
-Eon runs on x86_64 Linux with Wayland and installs with Nix. The beta includes a preview for Apple Silicon Macs. Try it at [eonterm.com](https://eonterm.com) and report what breaks on [GitHub](https://github.com/Yazelix/eon/issues); [Coming from Nova](https://github.com/Yazelix/eon#coming-from-nova) explains what changes. Nova stays fully supported.
+Eon runs on x86_64 Linux with Wayland and installs with Nix. The beta includes a preview for Apple Silicon Macs. Try it at [eonterm.com](https://eonterm.com) and report what breaks on [GitHub](https://github.com/eonterm/eon/issues); [Coming from Nova](https://github.com/eonterm/eon#coming-from-nova) explains what changes. Nova stays fully supported.
 
 ---
 
